@@ -1,0 +1,297 @@
+﻿cod_produto;descricao;categoria;subcategoria;marca;unidade;preco_tabela;custo_unitario;fornecedor;cnpj_fornecedor;data_cadastro
+CC00001;Cimento CP II-E 32 50kg - Linha Econômica;Básicos;Cimento;Linha Econômica;UN;32,94;26,58;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2020-01-18
+CC00002;Cimento CP II-E 32 50kg - Linha Profissional;Básicos;Cimento;Linha Profissional;UN;40,01;32,49;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2021-09-02
+CC00003;Cimento CP II-F 40 50kg - Linha Econômica;Básicos;Cimento;Linha Econômica;UN;35,17;29,24;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2022-05-08
+CC00004;Cimento CP II-F 40 50kg - Linha Profissional;Básicos;Cimento;Linha Profissional;UN;42,3;35,02;Cimentos Pireneus do Cerrado;1234567000195;2021-11-19
+CC00005;Cimento CP V ARI 40kg - Linha Econômica;Básicos;Cimento;Linha Econômica;UN;40,65;33,27;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2022-08-23
+CC00006;Cimento CP V ARI 40kg - Linha Profissional;Básicos;Cimento;Linha Profissional;UN;48,22;38,83;Aço Planalto Distribuidora;3456789000188;2022-12-14
+CC00007;Cimento CP V ARI 40kg - Linha Premium;Básicos;Cimento;Linha Premium;UN;60,85;48,55;Cimentos Pireneus do Cerrado;1234567000195;2022-11-13
+CC00008;Cimento Branco 1kg - Linha Econômica;Básicos;Cimento;Linha Econômica;UN;5,95;4,77;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2020-12-04
+CC00009;Cimento Branco 1kg - Linha Profissional;Básicos;Cimento;Linha Profissional;UN;6,89;5,79;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2021-06-22
+CC00010;Cimento Branco 1kg - Linha Premium;Básicos;Cimento;Linha Premium;UN;8,82;6,76;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2023-05-02
+CC00011;Argamassa AC-I 20kg - Linha Econômica;Básicos;Argamassa;Linha Econômica;UN;14,2;11,48;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2023-05-19
+CC00012;Argamassa AC-I 20kg - Linha Profissional;Básicos;Argamassa;Linha Profissional;UN;16,69;13,62;Aço Planalto Distribuidora;03.456.789/0001-88;2023-05-02
+CC00013;Argamassa AC-I 20kg - Linha Premium;Básicos;Argamassa;Linha Premium;UN;21,32;16,22;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2021-06-14
+CC00014;Argamassa AC-II 20kg - Linha Econômica;Básicos;Argamassa;Linha Econômica;UN;24,11;19,94;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2019-09-23
+CC00015;Argamassa AC-II 20kg - Linha Profissional;Básicos;Argamassa;Linha Profissional;UN;27,25;22,25;Cerâmica Vale do Meia Ponte;22334455000186;2021-12-09
+CC00016;Argamassa AC-II 20kg - Linha Premium;Básicos;Argamassa;Linha Premium;UN;36,85;28,31;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2021-11-28
+CC00017;Argamassa AC-III 20kg - Linha Econômica;Básicos;Argamassa;Linha Econômica;UN;32,96;27,3;Aço Planalto Distribuidora;3456789000188;2020-06-09
+CC00018;Argamassa AC-III 20kg - Linha Profissional;Básicos;Argamassa;Linha Profissional;UN;40,75;34,16;Aço Planalto Distribuidora;03.456.789/0001-88;2023-06-14
+CC00019;Argamassa AC-III 20kg - Linha Premium;Básicos;Argamassa;Linha Premium;UN;51,23;39,29;Aço Planalto Distribuidora;03.456.789/0001-88;2021-08-17
+CC00020;Rejunte Flexível 1kg - Linha Econômica;Básicos;Argamassa;Linha Econômica;UN;8,5;7,05;Aço Planalto Distribuidora;03.456.789/0001-88;2019-11-14
+CC00021;Rejunte Flexível 1kg - Linha Profissional;Básicos;Argamassa;Linha Profissional;UN;9,62;8,13;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2021-05-27
+CC00022;Rejunte Flexível 1kg - Linha Premium;Básicos;Argamassa;Linha Premium;UN;12,61;9,77;Aço Planalto Distribuidora;03.456.789/0001-88;2022-08-16
+CC00023;Areia Média m3 - Linha Econômica;Básicos;Agregados;Linha Econômica;M3;139,25;116,26;Aço Planalto Distribuidora;03.456.789/0001-88;2022-02-27
+CC00024;Areia Média m3 - Linha Profissional;Básicos;Agregados;Linha Profissional;M3;160,92;135,83;Aço Planalto Distribuidora;3456789000188;2020-11-26
+CC00025;Areia Fina m3 - Linha Econômica;Básicos;Agregados;Linha Econômica;M3;150,53;;Aço Planalto Distribuidora;3456789000188;2023-01-19
+CC00026;Areia Fina m3 - Linha Profissional;Básicos;Agregados;Linha Profissional;M3;177,28;146,7;Cimentos Pireneus do Cerrado;1234567000195;2019-07-03
+CC00027;Areia Fina m3 - Linha Premium;Básicos;Agregados;Linha Premium;M3;233,0;181,09;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2020-08-04
+CC00028;Brita 1 m3 - Linha Econômica;Básicos;Agregados;Linha Econômica;M3;157,53;127,15;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2021-07-25
+CC00029;Brita 1 m3 - Linha Profissional;Básicos;Agregados;Linha Profissional;M3;188,23;154,09;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2019-06-29
+CC00030;Brita 1 m3 - Linha Premium;Básicos;Agregados;Linha Premium;M3;239,57;186,68;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2019-12-07
+CC00031;Brita 0 m3 - Linha Econômica;Básicos;Agregados;Linha Econômica;M3;164,06;138,27;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2022-01-21
+CC00032;Brita 0 m3 - Linha Profissional;Básicos;Agregados;Linha Profissional;M3;191,15;153,64;Aço Planalto Distribuidora;3456789000188;2020-10-21
+CC00033;Cal Hidratada 20kg - Linha Econômica;Básicos;Agregados;Linha Econômica;UN;16,43;13,18;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2021-06-06
+CC00034;Cal Hidratada 20kg - Linha Profissional;Básicos;Agregados;Linha Profissional;UN;19,4;16,02;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2021-04-18
+CC00035;Cal Hidratada 20kg - Linha Premium;Básicos;Agregados;Linha Premium;UN;25,98;20,17;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2023-12-18
+CC00036;Vergalhão CA-50 8mm 12m - Linha Econômica;Básicos;Aço;Linha Econômica;UN;36,51;30,23;Aço Planalto Distribuidora;03.456.789/0001-88;2023-04-19
+CC00037;Vergalhão CA-50 8mm 12m - Linha Profissional;Básicos;Aço;Linha Profissional;UN;43,92;37,02;Aço Planalto Distribuidora;03.456.789/0001-88;2019-07-26
+CC00038;Vergalhão CA-50 10mm 12m - Linha Econômica;Básicos;Aço;Linha Econômica;UN;54,44;44,48;Areal e Pedreira Rio dos Bois;998877000113;2023-11-19
+CC00039;Vergalhão CA-50 10mm 12m - Linha Profissional;Básicos;Aço;Linha Profissional;UN;63,37;50,96;Cerâmica Vale do Meia Ponte;22334455000186;2020-03-25
+CC00040;Vergalhão CA-50 10mm 12m - Linha Premium;Básicos;Aço;Linha Premium;UN;84,65;66,15;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2021-05-24
+CC00041;Vergalhão CA-60 5mm 12m - Linha Econômica;Básicos;Aço;Linha Econômica;UN;16,73;13,42;Areal e Pedreira Rio dos Bois;998877000113;2021-09-05
+CC00042;Vergalhão CA-60 5mm 12m - Linha Profissional;Básicos;Aço;Linha Profissional;UN;19,61;15,75;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2019-03-27
+CC00043;Vergalhão CA-60 5mm 12m - Linha Premium;Básicos;Aço;Linha Premium;UN;25,77;19,34;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2022-11-23
+CC00044;Tela Soldada 2x3m - Linha Econômica;Básicos;Aço;Linha Econômica;UN;78,22;64,46;Cerâmica Vale do Meia Ponte;22334455000186;2019-02-12
+CC00045;Tela Soldada 2x3m - Linha Profissional;Básicos;Aço;Linha Profissional;UN;90,77;75,46;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2022-10-31
+CC00046;Tela Soldada 2x3m - Linha Premium;Básicos;Aço;Linha Premium;UN;115,2;86,76;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2019-03-02
+CC00047;Arame Recozido 1kg - Linha Econômica;Básicos;Aço;Linha Econômica;UN;18,98;15,99;Aço Planalto Distribuidora;3456789000188;2022-02-12
+CC00048;Arame Recozido 1kg - Linha Profissional;Básicos;Aço;Linha Profissional;UN;22,39;18,81;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2023-01-17
+CC00049;Tijolo Cerâmico 8 Furos (cento) - Linha Econômica;Básicos;Alvenaria;Linha Econômica;UN;75,65;63,76;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2019-11-28
+CC00050;Tijolo Cerâmico 8 Furos (cento) - Linha Profissional;Básicos;Alvenaria;Linha Profissional;UN;87,03;71,03;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2020-07-17
+CC00051;Bloco de Concreto 14x19x39 - Linha Econômica;Básicos;Alvenaria;Linha Econômica;UN;4,21;3,46;Cerâmica Vale do Meia Ponte;22334455000186;2023-03-08
+CC00052;Bloco de Concreto 14x19x39 - Linha Profissional;Básicos;Alvenaria;Linha Profissional;UN;4,96;4,03;Aço Planalto Distribuidora;03.456.789/0001-88;2019-08-24
+CC00053;Bloco de Concreto 14x19x39 - Linha Premium;Básicos;Alvenaria;Linha Premium;UN;6,53;5,09;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2021-07-17
+CC00054;Bloco Estrutural 14x19x29 - Linha Econômica;Básicos;Alvenaria;Linha Econômica;UN;5,15;4,3;Areal e Pedreira Rio dos Bois;00.998.877/0001-13;2021-08-06
+CC00055;Bloco Estrutural 14x19x29 - Linha Profissional;Básicos;Alvenaria;Linha Profissional;UN;5,92;4,84;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2022-10-06
+CC00056;Bloco Estrutural 14x19x29 - Linha Premium;Básicos;Alvenaria;Linha Premium;UN;7,63;5,74;Cimentos Pireneus do Cerrado;01.234.567/0001-95;2019-12-11
+CC00057;Tubo PVC Soldável 25mm 6m - Linha Econômica;Hidráulica;Tubos;Linha Econômica;UN;28,48;18,3;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-05-29
+CC00058;Tubo PVC Soldável 25mm 6m - Linha Profissional;Hidráulica;Tubos;Linha Profissional;UN;32,13;19,72;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-02-03
+CC00059;Tubo PVC Soldável 25mm 6m - Linha Premium;Hidraulica;Tubos;Linha Premium;UN;42,08;24,72;Hidrocentro Tubos e Conexões;8765432000103;2023-11-09
+CC00060;Tubo PVC Soldável 25mm 6m - Marca Própria Cerrado;Hidraulica;Tubos;Marca Própria Cerrado;UN;30,46;17,27;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-07-07
+CC00061;Tubo PVC Soldável 50mm 6m - Linha Econômica;Hidráulica;Tubos;Linha Econômica;UN;69,41;44,68;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2022-05-23
+CC00062;Tubo PVC Soldável 50mm 6m - Linha Profissional;Hidráulica;Tubos;Linha Profissional;UN;78,64;;Hidrocentro Tubos e Conexões;8765432000103;2023-12-28
+CC00063;Tubo Esgoto 100mm 6m - Linha Econômica;Hidráulica;Tubos;Linha Econômica;UN;74,43;47,07;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2020-01-01
+CC00064;Tubo Esgoto 100mm 6m - Linha Profissional;Hidráulica;Tubos;Linha Profissional;UN;88,88;59,42;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-04-16
+CC00065;Tubo PPR 25mm 3m - Linha Econômica;Hidráulica;Tubos;Linha Econômica;UN;33,48;22,35;Hidrocentro Tubos e Conexões;8765432000103;2019-11-11
+CC00066;Tubo PPR 25mm 3m - Linha Profissional;Hidráulica;Tubos;Linha Profissional;UN;38,75;26,18;Hidrocentro Tubos e Conexões;8765432000103;2023-04-28
+CC00067;Tubo PPR 25mm 3m - Linha Premium;Hidráulica;Tubos;Linha Premium;UN;52,15;30,01;Hidrocentro Tubos e Conexões;8765432000103;2019-04-12
+CC00068;Joelho 90 25mm - Linha Econômica;Hidráulica;Conexões;Linha Econômica;UN;1,62;0,99;Hidrocentro Tubos e Conexões;8765432000103;2020-08-27
+CC00069;Joelho 90 25mm - Linha Profissional;Hidráulica;Conexões;Linha Profissional;UN;1,85;1,23;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2020-03-09
+CC00070;Joelho 90 25mm - Linha Premium;Hidráulica;Conexões;Linha Premium;UN;2,48;;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2020-04-18
+CC00071;Joelho 90 25mm - Marca Própria Cerrado;Hidráulica;Conexões;Marca Própria Cerrado;UN;1,73;0,97;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-06-27
+CC00072;Tê Soldável 25mm - Linha Econômica;Hidráulica;Conexões;Linha Econômica;UN;2,07;1,25;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-05-10
+CC00073;Tê Soldável 25mm - Linha Profissional;Hidráulica;Conexões;Linha Profissional;UN;2,56;1,54;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-05-22
+CC00074;Tê Soldável 25mm - Linha Premium;Hidráulica;Conexões;Linha Premium;UN;3,3;1,91;Hidrocentro Tubos e Conexões;8765432000103;2022-11-05
+CC00075;Tê Soldável 25mm - Marca Própria Cerrado;Hidráulica;Conexões;Marca Própria Cerrado;UN;2,3;1,29;Hidrocentro Tubos e Conexões;8765432000103;2019-09-13
+CC00076;Luva 50mm - Linha Econômica;Hidráulica;Conexões;Linha Econômica;UN;4,14;2,6;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2021-05-29
+CC00077;Luva 50mm - Linha Profissional;Hidráulica;Conexões;Linha Profissional;UN;4,79;3,07;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2022-02-21
+CC00078;Luva 50mm - Linha Premium;Hidráulica;Conexões;Linha Premium;UN;6,32;3,8;Hidrocentro Tubos e Conexões;8765432000103;2020-03-17
+CC00079;Luva 50mm - Marca Própria Cerrado;Hidraulica;Conexões;Marca Própria Cerrado;UN;4,48;2,44;Hidrocentro Tubos e Conexões;8765432000103;2023-02-15
+CC00080;Registro de Gaveta 3/4 - Linha Econômica;Hidráulica;Conexões;Linha Econômica;UN;52,19;33,48;Hidrocentro Tubos e Conexões;8765432000103;2021-05-24
+CC00081;Registro de Gaveta 3/4 - Linha Profissional;Hidráulica;Conexões;Linha Profissional;UN;61,15;38,39;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2021-10-14
+CC00082;Registro de Gaveta 3/4 - Linha Premium;Hidráulica;Conexões;Linha Premium;UN;78,02;45,2;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-12-02
+CC00083;Registro de Gaveta 3/4 - Marca Própria Cerrado;Hidraulica;Conexões;Marca Própria Cerrado;UN;54,12;29,46;Hidrocentro Tubos e Conexões;8765432000103;2022-10-28
+CC00084;Adaptador Soldável 25mm - Linha Econômica;Hidraulica;Conexões;Linha Econômica;UN;2,41;1,5;Hidrocentro Tubos e Conexões;8765432000103;2022-03-13
+CC00085;Adaptador Soldável 25mm - Linha Profissional;Hidráulica;Conexões;Linha Profissional;UN;2,98;1,99;Hidrocentro Tubos e Conexões;8765432000103;2019-11-18
+CC00086;Adaptador Soldável 25mm - Linha Premium;Hidraulica;Conexões;Linha Premium;UN;3,79;2,15;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-03-02
+CC00087;Adaptador Soldável 25mm - Marca Própria Cerrado;Hidraulica;Conexões;Marca Própria Cerrado;UN;2,74;1,59;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-04-06
+CC00088;Caixa d'Água 500L - Linha Econômica;Hidráulica;Reservatórios;Linha Econômica;UN;332,95;221,84;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-01-15
+CC00089;Caixa d'Água 500L - Linha Profissional;Hidraulica;Reservatórios;Linha Profissional;UN;388,21;247,75;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2021-12-23
+CC00090;Caixa d'Água 1000L - Linha Econômica;Hidraulica;Reservatórios;Linha Econômica;UN;466,43;294,8;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-02-27
+CC00091;Caixa d'Água 1000L - Linha Profissional;Hidráulica;Reservatórios;Linha Profissional;UN;536,47;359,77;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2021-07-16
+CC00092;Caixa d'Água 1000L - Linha Premium;Hidráulica;Reservatórios;Linha Premium;UN;710,21;403,44;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2022-06-03
+CC00093;Caixa d'Água 1000L - Marca Própria Cerrado;Hidráulica;Reservatórios;Marca Própria Cerrado;UN;500,04;264,09;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2022-04-20
+CC00094;Caixa d'Água 310L - Linha Econômica;Hidráulica;Reservatórios;Linha Econômica;UN;252,08;165,07;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2024-01-01
+CC00095;Caixa d'Água 310L - Linha Profissional;Hidráulica;Reservatórios;Linha Profissional;UN;306,82;197,89;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-10-08
+CC00096;Torneira de Parede Cromada - Linha Econômica;Hidraulica;Metais;Linha Econômica;UN;42,55;25,75;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2022-10-18
+CC00097;Torneira de Parede Cromada - Linha Profissional;Hidráulica;Metais;Linha Profissional;UN;49,84;32,39;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-01-10
+CC00098;Chuveiro Elétrico 5500W - Linha Econômica;Hidraulica;Metais;Linha Econômica;UN;87,21;58,48;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-07-27
+CC00099;Chuveiro Elétrico 5500W - Linha Profissional;Hidráulica;Metais;Linha Profissional;UN;97,63;61,79;Hidrocentro Tubos e Conexões;8765432000103;2022-04-25
+CC00100;Chuveiro Elétrico 5500W - Linha Premium;Hidráulica;Metais;Linha Premium;UN;126,07;74,84;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2021-03-30
+CC00101;Chuveiro Elétrico 5500W - Marca Própria Cerrado;Hidraulica;Metais;Marca Própria Cerrado;UN;91,68;51,76;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2020-07-15
+CC00102;Misturador Monocomando - Linha Econômica;Hidráulica;Metais;Linha Econômica;UN;284,37;190,86;Hidrocentro Tubos e Conexões;8765432000103;2023-10-12
+CC00103;Misturador Monocomando - Linha Profissional;Hidráulica;Metais;Linha Profissional;UN;336,49;221,17;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-03-24
+CC00104;Misturador Monocomando - Linha Premium;Hidraulica;Metais;Linha Premium;UN;440,51;254,06;Hidrocentro Tubos e Conexões;8765432000103;2019-07-22
+CC00105;Ducha Higiênica - Linha Econômica;Hidráulica;Metais;Linha Econômica;UN;112,26;76,08;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-06-21
+CC00106;Ducha Higiênica - Linha Profissional;Hidraulica;Metais;Linha Profissional;UN;126,24;78,0;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2019-01-28
+CC00107;Ducha Higiênica - Linha Premium;Hidraulica;Metais;Linha Premium;UN;169,27;106,15;Hidrocentro Tubos e Conexões;08.765.432/0001-03;2023-09-27
+CC00108;Cabo Flexível 2,5mm 100m - Linha Econômica;ELETRICA;Fios e Cabos;Linha Econômica;UN;238,66;141,74;Elétrica Brasil Central;31.112.233/0001-00;2019-04-09
+CC00109;Cabo Flexível 2,5mm 100m - Linha Profissional;Elétrica;Fios e Cabos;Linha Profissional;UN;284,85;184,01;Elétrica Brasil Central;31.112.233/0001-00;2024-01-14
+CC00110;Cabo Flexível 4mm 100m - Linha Econômica;Elétrica;Fios e Cabos;Linha Econômica;UN;370,6;222,78;Elétrica Brasil Central;31.112.233/0001-00;2021-04-28
+CC00111;Cabo Flexível 4mm 100m - Linha Profissional;Elétrica;Fios e Cabos;Linha Profissional;UN;421,32;270,17;Elétrica Brasil Central;31.112.233/0001-00;2019-03-18
+CC00112;Cabo Flexível 4mm 100m - Linha Premium;Elétrica;Fios e Cabos;Linha Premium;UN;565,9;314,58;Elétrica Brasil Central;31.112.233/0001-00;2021-05-02
+CC00113;Cabo Flexível 4mm 100m - Marca Própria Cerrado;Elétrica;Fios e Cabos;Marca Própria Cerrado;UN;400,24;222,73;Elétrica Brasil Central;31.112.233/0001-00;2019-10-22
+CC00114;Cabo Flexível 6mm 100m - Linha Econômica;Elétrica;Fios e Cabos;Linha Econômica;UN;550,05;333,99;Elétrica Brasil Central;31.112.233/0001-00;2022-09-10
+CC00115;Cabo Flexível 6mm 100m - Linha Profissional;Elétrica;Fios e Cabos;Linha Profissional;UN;633,39;409,83;Elétrica Brasil Central;31.112.233/0001-00;2021-05-21
+CC00116;Cabo PP 3x1,5mm m - Linha Econômica;Elétrica;Fios e Cabos;Linha Econômica;M;5,75;3,7;Elétrica Brasil Central;31112233000100;2020-12-16
+CC00117;Cabo PP 3x1,5mm m - Linha Profissional;Elétrica;Fios e Cabos;Linha Profissional;M;6,88;;Elétrica Brasil Central;31.112.233/0001-00;2024-02-06
+CC00118;Cabo PP 3x1,5mm m - Linha Premium;Elétrica;Fios e Cabos;Linha Premium;M;9,01;5,31;Elétrica Brasil Central;31.112.233/0001-00;2021-10-25
+CC00119;Cabo PP 3x1,5mm m - Marca Própria Cerrado;Elétrica;Fios e Cabos;Marca Própria Cerrado;M;6,38;3,32;Elétrica Brasil Central;31112233000100;2020-07-26
+CC00120;Tomada 10A Branca - Linha Econômica;ELETRICA;Tomadas e Interruptores;Linha Econômica;UN;10,73;6,59;Elétrica Brasil Central;31.112.233/0001-00;2023-11-23
+CC00121;Tomada 10A Branca - Linha Profissional;ELETRICA;Tomadas e Interruptores;Linha Profissional;UN;12,88;8,26;Elétrica Brasil Central;31.112.233/0001-00;2023-12-06
+CC00122;Tomada 10A Branca - Linha Premium;ELETRICA;Tomadas e Interruptores;Linha Premium;UN;16,57;9,45;Elétrica Brasil Central;31.112.233/0001-00;2020-06-12
+CC00123;Tomada 20A Branca - Linha Econômica;Elétrica;Tomadas e Interruptores;Linha Econômica;UN;12,6;7,83;Elétrica Brasil Central;31112233000100;2022-04-20
+CC00124;Tomada 20A Branca - Linha Profissional;ELETRICA;Tomadas e Interruptores;Linha Profissional;UN;14,98;9,4;Elétrica Brasil Central;31112233000100;2020-07-21
+CC00125;Tomada 20A Branca - Linha Premium;Elétrica;Tomadas e Interruptores;Linha Premium;UN;19,34;11,3;Elétrica Brasil Central;31.112.233/0001-00;2021-03-05
+CC00126;Interruptor Simples - Linha Econômica;Elétrica;Tomadas e Interruptores;Linha Econômica;UN;10,24;6,19;Elétrica Brasil Central;31.112.233/0001-00;2021-12-10
+CC00127;Interruptor Simples - Linha Profissional;Elétrica;Tomadas e Interruptores;Linha Profissional;UN;11,77;7,0;Elétrica Brasil Central;31112233000100;2020-01-10
+CC00128;Interruptor Simples - Linha Premium;Elétrica;Tomadas e Interruptores;Linha Premium;UN;15,59;8,96;Elétrica Brasil Central;31112233000100;2021-03-30
+CC00129;Interruptor Paralelo - Linha Econômica;Elétrica;Tomadas e Interruptores;Linha Econômica;UN;14,7;8,61;Elétrica Brasil Central;31112233000100;2022-10-31
+CC00130;Interruptor Paralelo - Linha Profissional;Elétrica;Tomadas e Interruptores;Linha Profissional;UN;16,92;10,05;Elétrica Brasil Central;31.112.233/0001-00;2021-09-13
+CC00131;Interruptor Paralelo - Linha Premium;ELETRICA;Tomadas e Interruptores;Linha Premium;UN;21,96;13,0;Elétrica Brasil Central;31.112.233/0001-00;2023-05-11
+CC00132;Interruptor Paralelo - Marca Própria Cerrado;Elétrica;Tomadas e Interruptores;Marca Própria Cerrado;UN;15,87;8,98;Elétrica Brasil Central;31.112.233/0001-00;2021-12-10
+CC00133;Lâmpada LED 9W - Linha Econômica;Elétrica;Iluminação;Linha Econômica;UN;8,25;5,18;Elétrica Brasil Central;31112233000100;2023-09-12
+CC00134;Lâmpada LED 9W - Linha Profissional;Elétrica;Iluminação;Linha Profissional;UN;10,09;5,95;Elétrica Brasil Central;31.112.233/0001-00;2019-01-28
+CC00135;Lâmpada LED 9W - Linha Premium;Elétrica;Iluminação;Linha Premium;UN;12,6;7,03;Elétrica Brasil Central;31.112.233/0001-00;2021-08-23
+CC00136;Lâmpada LED 15W - Linha Econômica;Elétrica;Iluminação;Linha Econômica;UN;13,89;8,06;Elétrica Brasil Central;31.112.233/0001-00;2021-03-17
+CC00137;Lâmpada LED 15W - Linha Profissional;Elétrica;Iluminação;Linha Profissional;UN;16,08;9,66;Elétrica Brasil Central;31.112.233/0001-00;2020-08-13
+CC00138;Lâmpada LED 15W - Linha Premium;Elétrica;Iluminação;Linha Premium;UN;20,84;12,49;Elétrica Brasil Central;31.112.233/0001-00;2022-12-08
+CC00139;Painel LED Embutir 24W - Linha Econômica;Elétrica;Iluminação;Linha Econômica;UN;41,56;26,53;Elétrica Brasil Central;31.112.233/0001-00;2023-10-15
+CC00140;Painel LED Embutir 24W - Linha Profissional;Elétrica;Iluminação;Linha Profissional;UN;50,07;29,6;Elétrica Brasil Central;31112233000100;2024-02-23
+CC00141;Painel LED Embutir 24W - Linha Premium;Elétrica;Iluminação;Linha Premium;UN;63,48;36,1;Elétrica Brasil Central;31.112.233/0001-00;2020-09-16
+CC00142;Refletor LED 50W - Linha Econômica;Elétrica;Iluminação;Linha Econômica;UN;60,33;37,38;Elétrica Brasil Central;31.112.233/0001-00;2023-10-12
+CC00143;Refletor LED 50W - Linha Profissional;ELETRICA;Iluminação;Linha Profissional;UN;68,56;40,21;Elétrica Brasil Central;31.112.233/0001-00;2019-10-14
+CC00144;Disjuntor DIN 20A - Linha Econômica;Elétrica;Proteção;Linha Econômica;UN;16,7;10,28;Elétrica Brasil Central;31112233000100;2020-03-18
+CC00145;Disjuntor DIN 20A - Linha Profissional;Elétrica;Proteção;Linha Profissional;UN;19,89;12,81;Elétrica Brasil Central;31.112.233/0001-00;2023-05-17
+CC00146;Disjuntor DIN 20A - Linha Premium;Elétrica;Proteção;Linha Premium;UN;26,08;14,46;Elétrica Brasil Central;31.112.233/0001-00;2023-05-22
+CC00147;Disjuntor DIN 32A - Linha Econômica;Elétrica;Proteção;Linha Econômica;UN;18,95;11,83;Elétrica Brasil Central;31.112.233/0001-00;2022-12-20
+CC00148;Disjuntor DIN 32A - Linha Profissional;Elétrica;Proteção;Linha Profissional;UN;22,68;13,4;Elétrica Brasil Central;31.112.233/0001-00;2021-10-06
+CC00149;Disjuntor DIN 32A - Linha Premium;Elétrica;Proteção;Linha Premium;UN;30,4;17,17;Elétrica Brasil Central;31.112.233/0001-00;2022-12-31
+CC00150;Disjuntor DIN 32A - Marca Própria Cerrado;ELETRICA;Proteção;Marca Própria Cerrado;UN;21,18;10,81;Elétrica Brasil Central;31112233000100;2022-01-12
+CC00151;Quadro de Distribuição 12 - Linha Econômica;Elétrica;Proteção;Linha Econômica;UN;76,56;49,2;Elétrica Brasil Central;31.112.233/0001-00;2024-03-11
+CC00152;Quadro de Distribuição 12 - Linha Profissional;ELETRICA;Proteção;Linha Profissional;UN;90,61;57,77;Elétrica Brasil Central;31112233000100;2023-10-09
+CC00153;Quadro de Distribuição 12 - Linha Premium;Elétrica;Proteção;Linha Premium;UN;114,71;68,63;Elétrica Brasil Central;31.112.233/0001-00;2022-08-05
+CC00154;DPS 275V - Linha Econômica;Elétrica;Proteção;Linha Econômica;UN;50,33;30,61;Elétrica Brasil Central;31.112.233/0001-00;2021-02-28
+CC00155;DPS 275V - Linha Profissional;ELETRICA;Proteção;Linha Profissional;UN;60,63;36,72;Elétrica Brasil Central;31112233000100;2020-06-12
+CC00156;DPS 275V - Linha Premium;Elétrica;Proteção;Linha Premium;UN;78,43;44,44;Elétrica Brasil Central;31112233000100;2022-05-21
+CC00157;Tinta Acrílica Fosca 18L - Linha Econômica;Tintas;Tinta Acrílica;Linha Econômica;UN;248,9;155,05;Tintas Ipê Industrial;45.678.901/0001-75;2021-05-25
+CC00158;Tinta Acrílica Fosca 18L - Linha Profissional;Tintas;Tinta Acrílica;Linha Profissional;UN;282,31;181,08;Tintas Ipê Industrial;45.678.901/0001-75;2023-07-05
+CC00159;Tinta Acrílica Fosca 18L - Linha Premium;Tintas;Tinta Acrílica;Linha Premium;UN;376,9;225,26;Tintas Ipê Industrial;45.678.901/0001-75;2019-07-23
+CC00160;Tinta Acrílica Fosca 18L - Marca Própria Cerrado;Tintas;Tinta Acrílica;Marca Própria Cerrado;UN;262,5;147,34;Tintas Ipê Industrial;45.678.901/0001-75;2024-02-14
+CC00161;Tinta Acrílica Premium 18L - Linha Econômica;Tintas;Tinta Acrílica;Linha Econômica;UN;422,57;279,24;Tintas Ipê Industrial;45.678.901/0001-75;2019-03-19
+CC00162;Tinta Acrílica Premium 18L - Linha Profissional;Tintas;Tinta Acrílica;Linha Profissional;UN;487,97;303,4;Tintas Ipê Industrial;45.678.901/0001-75;2019-05-21
+CC00163;Tinta Acrílica Semibrilho 3,6L - Linha Econômica;Tintas;Tinta Acrílica;Linha Econômica;UN;98,63;64,66;Tintas Ipê Industrial;45678901000175;2020-05-20
+CC00164;Tinta Acrílica Semibrilho 3,6L - Linha Profissional;Tintas;Tinta Acrílica;Linha Profissional;UN;121,3;84,55;Tintas Ipê Industrial;45678901000175;2023-10-23
+CC00165;Tinta Acrílica Semibrilho 3,6L - Linha Premium;Tintas;Tinta Acrílica;Linha Premium;UN;150,51;96,52;Tintas Ipê Industrial;45.678.901/0001-75;2022-12-20
+CC00166;Tinta Acrílica Semibrilho 3,6L - Marca Própria Cerrado;Tintas;Tinta Acrílica;Marca Própria Cerrado;UN;111,28;61,29;Tintas Ipê Industrial;45.678.901/0001-75;2022-09-17
+CC00167;Tinta Látex PVA 18L - Linha Econômica;Tintas;Látex e Massa;Linha Econômica;UN;139,76;95,21;Tintas Ipê Industrial;45.678.901/0001-75;2023-03-02
+CC00168;Tinta Látex PVA 18L - Linha Profissional;Tintas;Látex e Massa;Linha Profissional;UN;172,63;120,78;Tintas Ipê Industrial;45.678.901/0001-75;2020-05-14
+CC00169;Tinta Látex PVA 18L - Linha Premium;Tintas;Látex e Massa;Linha Premium;UN;213,5;131,92;Tintas Ipê Industrial;45.678.901/0001-75;2022-07-10
+CC00170;Massa Corrida 25kg - Linha Econômica;Tintas;Látex e Massa;Linha Econômica;UN;58,48;36,95;Tintas Ipê Industrial;45.678.901/0001-75;2022-06-30
+CC00171;Massa Corrida 25kg - Linha Profissional;Tintas;Látex e Massa;Linha Profissional;UN;71,38;48,26;Tintas Ipê Industrial;45678901000175;2021-05-03
+CC00172;Massa Corrida 25kg - Linha Premium;Tintas;Látex e Massa;Linha Premium;UN;89,64;51,91;Tintas Ipê Industrial;45.678.901/0001-75;2021-01-24
+CC00173;Massa Acrílica 25kg - Linha Econômica;Tintas;Látex e Massa;Linha Econômica;UN;84,11;54,05;Tintas Ipê Industrial;45.678.901/0001-75;2019-06-11
+CC00174;Massa Acrílica 25kg - Linha Profissional;Tintas;Látex e Massa;Linha Profissional;UN;102,89;69,58;Tintas Ipê Industrial;45.678.901/0001-75;2021-10-11
+CC00175;Massa Acrílica 25kg - Linha Premium;Tintas;Látex e Massa;Linha Premium;UN;130,45;74,38;Tintas Ipê Industrial;45.678.901/0001-75;2019-09-17
+CC00176;Massa Acrílica 25kg - Marca Própria Cerrado;Tintas;Látex e Massa;Marca Própria Cerrado;UN;92,43;54,41;Tintas Ipê Industrial;45678901000175;2020-02-22
+CC00177;Selador Acrílico 18L - Linha Econômica;Tintas;Látex e Massa;Linha Econômica;UN;115,56;77,51;Tintas Ipê Industrial;45.678.901/0001-75;2020-10-28
+CC00178;Selador Acrílico 18L - Linha Profissional;Tintas;Látex e Massa;Linha Profissional;UN;134,98;89,59;Tintas Ipê Industrial;45.678.901/0001-75;2020-01-19
+CC00179;Selador Acrílico 18L - Linha Premium;Tintas;Látex e Massa;Linha Premium;UN;179,0;110,33;Tintas Ipê Industrial;45.678.901/0001-75;2024-01-03
+CC00180;Esmalte Sintético 3,6L - Linha Econômica;Tintas;Esmalte e Verniz;Linha Econômica;UN;92,88;62,9;Tintas Ipê Industrial;45678901000175;2021-01-04
+CC00181;Esmalte Sintético 3,6L - Linha Profissional;Tintas;Esmalte e Verniz;Linha Profissional;UN;107,86;;Tintas Ipê Industrial;45.678.901/0001-75;2020-03-22
+CC00182;Esmalte Sintético 3,6L - Linha Premium;Tintas;Esmalte e Verniz;Linha Premium;UN;143,76;86,65;Tintas Ipê Industrial;45.678.901/0001-75;2019-02-17
+CC00183;Esmalte Sintético 3,6L - Marca Própria Cerrado;Tintas;Esmalte e Verniz;Marca Própria Cerrado;UN;98,72;58,66;Tintas Ipê Industrial;45.678.901/0001-75;2020-07-22
+CC00184;Verniz Marítimo 3,6L - Linha Econômica;Tintas;Esmalte e Verniz;Linha Econômica;UN;108,22;70,89;Tintas Ipê Industrial;45.678.901/0001-75;2023-07-20
+CC00185;Verniz Marítimo 3,6L - Linha Profissional;Tintas;Esmalte e Verniz;Linha Profissional;UN;131,2;87,24;Tintas Ipê Industrial;45.678.901/0001-75;2023-12-10
+CC00186;Verniz Marítimo 3,6L - Linha Premium;Tintas;Esmalte e Verniz;Linha Premium;UN;169,46;99,11;Tintas Ipê Industrial;45678901000175;2024-03-04
+CC00187;Fundo Preparador 3,6L - Linha Econômica;Tintas;Esmalte e Verniz;Linha Econômica;UN;66,63;43,64;Tintas Ipê Industrial;45.678.901/0001-75;2023-02-05
+CC00188;Fundo Preparador 3,6L - Linha Profissional;Tintas;Esmalte e Verniz;Linha Profissional;UN;80,63;50,28;Tintas Ipê Industrial;45.678.901/0001-75;2023-11-11
+CC00189;Rolo de Lã 23cm - Linha Econômica;Tintas;Acessórios de Pintura;Linha Econômica;UN;24,71;15,4;Tintas Ipê Industrial;45.678.901/0001-75;2020-07-11
+CC00190;Rolo de Lã 23cm - Linha Profissional;Tintas;Acessórios de Pintura;Linha Profissional;UN;29,44;20,45;Tintas Ipê Industrial;45.678.901/0001-75;2019-03-20
+CC00191;Rolo de Lã 23cm - Linha Premium;Tintas;Acessórios de Pintura;Linha Premium;UN;38,91;24,32;Tintas Ipê Industrial;45678901000175;2023-06-07
+CC00192;Trincha 3 pol - Linha Econômica;Tintas;Acessórios de Pintura;Linha Econômica;UN;12,58;8,75;Tintas Ipê Industrial;45678901000175;2021-05-03
+CC00193;Trincha 3 pol - Linha Profissional;Tintas;Acessórios de Pintura;Linha Profissional;UN;14,72;9,84;Tintas Ipê Industrial;45.678.901/0001-75;2020-01-29
+CC00194;Fita Crepe 48mm - Linha Econômica;Tintas;Acessórios de Pintura;Linha Econômica;UN;10,71;6,76;Tintas Ipê Industrial;45.678.901/0001-75;2019-01-04
+CC00195;Fita Crepe 48mm - Linha Profissional;Tintas;Acessórios de Pintura;Linha Profissional;UN;12,91;8,53;Tintas Ipê Industrial;45.678.901/0001-75;2021-02-18
+CC00196;Lixa d'Água 220 - Linha Econômica;Tintas;Acessórios de Pintura;Linha Econômica;UN;2,51;1,59;Tintas Ipê Industrial;45.678.901/0001-75;2020-03-11
+CC00197;Lixa d'Água 220 - Linha Profissional;Tintas;Acessórios de Pintura;Linha Profissional;UN;2,86;1,89;Tintas Ipê Industrial;45678901000175;2020-09-04
+CC00198;Lixa d'Água 220 - Linha Premium;Tintas;Acessórios de Pintura;Linha Premium;UN;3,71;2,31;Tintas Ipê Industrial;45.678.901/0001-75;2021-07-05
+CC00199;Martelo Unha 27mm - Linha Econômica;Ferramentas;Manuais;Linha Econômica;UN;33,84;21,76;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-02-20
+CC00200;Martelo Unha 27mm - Linha Profissional;Ferramentas;Manuais;Linha Profissional;UN;39,03;24,45;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-04-01
+CC00201;Trena 5m - Linha Econômica;Ferramentas;Manuais;Linha Econômica;UN;20,57;14,22;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-12-24
+CC00202;Trena 5m - Linha Profissional;Ferramentas;Manuais;Linha Profissional;UN;24,51;16,04;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-07-30
+CC00203;Trena 5m - Linha Premium;Ferramentas;Manuais;Linha Premium;UN;31,41;18,27;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-06-02
+CC00204;Trena 5m - Marca Própria Cerrado;Ferramentas;Manuais;Marca Própria Cerrado;UN;22,44;12,53;Ferramentas Goiás Atacado;5566778000186;2020-07-07
+CC00205;Nível de Alumínio 40cm - Linha Econômica;Ferramentas;Manuais;Linha Econômica;UN;30,41;20,18;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-09-24
+CC00206;Nível de Alumínio 40cm - Linha Profissional;Ferramentas;Manuais;Linha Profissional;UN;34,61;21,98;Ferramentas Goiás Atacado;5566778000186;2024-02-14
+CC00207;Colher de Pedreiro 8 pol - Linha Econômica;Ferramentas;Manuais;Linha Econômica;UN;19,58;13,37;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-02-27
+CC00208;Colher de Pedreiro 8 pol - Linha Profissional;Ferramentas;Manuais;Linha Profissional;UN;22,65;15,71;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-10-30
+CC00209;Colher de Pedreiro 8 pol - Linha Premium;Ferramentas;Manuais;Linha Premium;UN;28,91;18,41;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-10-20
+CC00210;Desempenadeira de Aço - Linha Econômica;Ferramentas;Manuais;Linha Econômica;UN;25,78;17,39;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-09-07
+CC00211;Desempenadeira de Aço - Linha Profissional;Ferramentas;Manuais;Linha Profissional;UN;30,07;20,75;Ferramentas Goiás Atacado;5566778000186;2022-06-27
+CC00212;Desempenadeira de Aço - Linha Premium;Ferramentas;Manuais;Linha Premium;UN;38,11;23,22;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-08-09
+CC00213;Desempenadeira de Aço - Marca Própria Cerrado;Ferramentas;Manuais;Marca Própria Cerrado;UN;26,69;16,51;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-01-02
+CC00214;Furadeira de Impacto 650W - Linha Econômica;Ferramentas;Elétricas;Linha Econômica;UN;240,15;150,87;Ferramentas Goiás Atacado;5566778000186;2021-02-27
+CC00215;Furadeira de Impacto 650W - Linha Profissional;Ferramentas;Elétricas;Linha Profissional;UN;291,11;197,41;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-10-15
+CC00216;Furadeira de Impacto 650W - Linha Premium;Ferramentas;Elétricas;Linha Premium;UN;377,83;236,68;Ferramentas Goiás Atacado;05.566.778/0001-86;2024-01-30
+CC00217;Esmerilhadeira 4 1/2 - Linha Econômica;Ferramentas;Elétricas;Linha Econômica;UN;213,79;139,46;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-05-30
+CC00218;Esmerilhadeira 4 1/2 - Linha Profissional;Ferramentas;Elétricas;Linha Profissional;UN;255,17;166,15;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-07-19
+CC00219;Esmerilhadeira 4 1/2 - Linha Premium;Ferramentas;Elétricas;Linha Premium;UN;334,6;199,35;Ferramentas Goiás Atacado;5566778000186;2022-12-20
+CC00220;Esmerilhadeira 4 1/2 - Marca Própria Cerrado;Ferramentas;Elétricas;Marca Própria Cerrado;UN;241,97;130,98;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-12-13
+CC00221;Serra Circular 1400W - Linha Econômica;Ferramentas;Elétricas;Linha Econômica;UN;453,0;288,25;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-09-04
+CC00222;Serra Circular 1400W - Linha Profissional;Ferramentas;Elétricas;Linha Profissional;UN;545,97;378,07;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-06-03
+CC00223;Serra Circular 1400W - Linha Premium;Ferramentas;Elétricas;Linha Premium;UN;721,52;460,37;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-01-20
+CC00224;Serra Circular 1400W - Marca Própria Cerrado;Ferramentas;Elétricas;Marca Própria Cerrado;UN;495,34;299,2;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-10-13
+CC00225;Parafusadeira 12V - Linha Econômica;Ferramentas;Elétricas;Linha Econômica;UN;343,9;216,56;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-02-23
+CC00226;Parafusadeira 12V - Linha Profissional;Ferramentas;Elétricas;Linha Profissional;UN;404,79;259,68;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-09-09
+CC00227;Parafusadeira 12V - Linha Premium;Ferramentas;Elétricas;Linha Premium;UN;520,88;334,21;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-08-22
+CC00228;Carrinho de Mão 60L - Linha Econômica;Ferramentas;Equipamentos;Linha Econômica;UN;189,48;131,12;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-03-29
+CC00229;Carrinho de Mão 60L - Linha Profissional;Ferramentas;Equipamentos;Linha Profissional;UN;212,73;132,25;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-11-13
+CC00230;Carrinho de Mão 60L - Linha Premium;Ferramentas;Equipamentos;Linha Premium;UN;288,45;167,01;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-04-05
+CC00231;Carrinho de Mão 60L - Marca Própria Cerrado;Ferramentas;Equipamentos;Marca Própria Cerrado;UN;202,79;;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-08-29
+CC00232;Betoneira 150L - Linha Econômica;Ferramentas;Equipamentos;Linha Econômica;UN;1910,13;1265,63;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-02-17
+CC00233;Betoneira 150L - Linha Profissional;Ferramentas;Equipamentos;Linha Profissional;UN;2173,86;1453,16;Ferramentas Goiás Atacado;5566778000186;2020-09-23
+CC00234;Escada Alumínio 6 Degraus - Linha Econômica;Ferramentas;Equipamentos;Linha Econômica;UN;248,37;167,11;Ferramentas Goiás Atacado;5566778000186;2022-10-13
+CC00235;Escada Alumínio 6 Degraus - Linha Profissional;Ferramentas;Equipamentos;Linha Profissional;UN;282,05;180,43;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-04-07
+CC00236;Porcelanato 60x60 m2 - Linha Econômica;Acabamento;Pisos;Linha Econômica;M2;58,35;42,31;Revest Pisos e Revestimentos;67.890.123/0001-16;2019-04-19
+CC00237;Porcelanato 60x60 m2 - Linha Profissional;Acabamento;Pisos;Linha Profissional;M2;68,89;50,73;Revest Pisos e Revestimentos;67.890.123/0001-16;2019-06-20
+CC00238;Porcelanato 60x60 m2 - Linha Premium;Acabamento;Pisos;Linha Premium;M2;91,7;59,64;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2020-03-20
+CC00239;Porcelanato 80x80 m2 - Linha Econômica;Acabamento;Pisos;Linha Econômica;M2;83,87;56,93;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2023-09-10
+CC00240;Porcelanato 80x80 m2 - Linha Profissional;Acabamento;Pisos;Linha Profissional;M2;102,8;67,99;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2019-05-17
+CC00241;Porcelanato 80x80 m2 - Linha Premium;Acabamento;Pisos;Linha Premium;M2;127,05;84,57;Revest Pisos e Revestimentos;67.890.123/0001-16;2019-07-04
+CC00242;Piso Cerâmico 45x45 m2 - Linha Econômica;Acabamento;Pisos;Linha Econômica;M2;29,87;20,81;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2019-06-05
+CC00243;Piso Cerâmico 45x45 m2 - Linha Profissional;Acabamento;Pisos;Linha Profissional;M2;34,19;22,97;Revest Pisos e Revestimentos;67.890.123/0001-16;2021-09-22
+CC00244;Piso Cerâmico 45x45 m2 - Linha Premium;Acabamento;Pisos;Linha Premium;M2;44,81;29,59;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2019-07-30
+CC00245;Piso Cerâmico 45x45 m2 - Marca Própria Cerrado;Acabamento;Pisos;Marca Própria Cerrado;M2;32,63;21,0;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2021-02-15
+CC00246;Piso Cerâmico 45x45 m2 - Importado;Acabamento;Pisos;Importado;M2;41,09;30,08;Revest Pisos e Revestimentos;67890123000116;2019-12-04
+CC00247;Piso Vinílico m2 - Linha Econômica;Acabamento;Pisos;Linha Econômica;M2;74,95;52,98;Revest Pisos e Revestimentos;67.890.123/0001-16;2020-04-10
+CC00248;Piso Vinílico m2 - Linha Profissional;Acabamento;Pisos;Linha Profissional;M2;91,03;61,16;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2021-10-05
+CC00249;Piso Vinílico m2 - Linha Premium;Acabamento;Pisos;Linha Premium;M2;115,11;77,17;Revest Pisos e Revestimentos;67890123000116;2023-11-22
+CC00250;Piso Vinílico m2 - Marca Própria Cerrado;Acabamento;Pisos;Marca Própria Cerrado;M2;84,63;50,59;Revest Pisos e Revestimentos;67.890.123/0001-16;2021-07-21
+CC00251;Piso Vinílico m2 - Importado;Acabamento;Pisos;Importado;M2;103,57;72,2;Revest Pisos e Revestimentos;67.890.123/0001-16;2019-09-08
+CC00252;Revestimento Parede 32x57 m2 - Linha Econômica;Acabamento;Revestimentos;Linha Econômica;M2;39,2;27,5;Revest Pisos e Revestimentos;67.890.123/0001-16;2019-10-06
+CC00253;Revestimento Parede 32x57 m2 - Linha Profissional;Acabamento;Revestimentos;Linha Profissional;M2;45,05;32,59;Revest Pisos e Revestimentos;67.890.123/0001-16;2023-07-20
+CC00254;Revestimento Parede 32x57 m2 - Linha Premium;Acabamento;Revestimentos;Linha Premium;M2;57,04;35,17;Revest Pisos e Revestimentos;67.890.123/0001-16;2023-10-06
+CC00255;Pastilha de Vidro m2 - Linha Econômica;Acabamento;Revestimentos;Linha Econômica;M2;126,38;89,47;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2019-12-22
+CC00256;Pastilha de Vidro m2 - Linha Profissional;Acabamento;Revestimentos;Linha Profissional;M2;153,37;103,45;Revest Pisos e Revestimentos;67.890.123/0001-16;2021-06-09
+CC00257;Pastilha de Vidro m2 - Linha Premium;Acabamento;Revestimentos;Linha Premium;M2;189,67;116,9;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2019-04-06
+CC00258;Pastilha de Vidro m2 - Marca Própria Cerrado;Acabamento;Revestimentos;Marca Própria Cerrado;M2;135,78;80,99;Revest Pisos e Revestimentos;67.890.123/0001-16;2022-11-27
+CC00259;Vaso Sanitário com Caixa Acoplada - Linha Econômica;Acabamento;Louças;Linha Econômica;UN;458,59;305,47;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2020-06-29
+CC00260;Vaso Sanitário com Caixa Acoplada - Linha Profissional;Acabamento;Louças;Linha Profissional;UN;532,61;351,81;Cerâmica Vale do Meia Ponte;22334455000186;2023-07-27
+CC00261;Vaso Sanitário com Caixa Acoplada - Linha Premium;Acabamento;Louças;Linha Premium;UN;711,91;483,87;Revest Pisos e Revestimentos;67890123000116;2023-02-05
+CC00262;Vaso Sanitário com Caixa Acoplada - Marca Própria Cerrado;Acabamento;Louças;Marca Própria Cerrado;UN;501,84;294,2;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2021-02-25
+CC00263;Cuba de Apoio - Linha Econômica;Acabamento;Louças;Linha Econômica;UN;160,28;110,15;Revest Pisos e Revestimentos;67890123000116;2021-06-17
+CC00264;Cuba de Apoio - Linha Profissional;Acabamento;Louças;Linha Profissional;UN;194,1;138,31;Revest Pisos e Revestimentos;67.890.123/0001-16;2022-07-12
+CC00265;Cuba de Apoio - Linha Premium;Acabamento;Louças;Linha Premium;UN;250,8;172,24;Revest Pisos e Revestimentos;67890123000116;2023-08-23
+CC00266;Cuba de Apoio - Marca Própria Cerrado;Acabamento;Louças;Marca Própria Cerrado;UN;176,48;102,47;Cerâmica Vale do Meia Ponte;22.334.455/0001-86;2022-06-07
+CC00267;Lavatório com Coluna - Linha Econômica;Acabamento;Louças;Linha Econômica;UN;191,15;135,85;Revest Pisos e Revestimentos;67890123000116;2021-01-19
+CC00268;Lavatório com Coluna - Linha Profissional;Acabamento;Louças;Linha Profissional;UN;219,81;150,0;Revest Pisos e Revestimentos;67.890.123/0001-16;2022-10-09
+CC00269;Parafuso Sextavado 1/4 (cento) - Linha Econômica;Ferragens;Fixação;Linha Econômica;UN;29,52;15,59;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-08-16
+CC00270;Parafuso Sextavado 1/4 (cento) - Linha Profissional;Ferragens;Fixação;Linha Profissional;UN;34,77;19,82;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-02-14
+CC00271;Parafuso Sextavado 1/4 (cento) - Linha Premium;Ferragens;Fixação;Linha Premium;UN;45,83;21,89;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-08-02
+CC00272;Parafuso Sextavado 1/4 (cento) - Marca Própria Cerrado;Ferragens;Fixação;Marca Própria Cerrado;UN;31,77;15,38;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-02-07
+CC00273;Bucha 8mm (cento) - Linha Econômica;Ferragens;Fixação;Linha Econômica;UN;10,8;5,69;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-06-24
+CC00274;Bucha 8mm (cento) - Linha Profissional;Ferragens;Fixação;Linha Profissional;UN;12,73;7,24;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-06-18
+CC00275;Bucha 8mm (cento) - Linha Premium;Ferragens;Fixação;Linha Premium;UN;17,18;8,83;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-07-05
+CC00276;Bucha 8mm (cento) - Marca Própria Cerrado;Ferragens;Fixação;Marca Própria Cerrado;UN;12,01;5,09;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-11-17
+CC00277;Prego 17x27 1kg - Linha Econômica;Ferragens;Fixação;Linha Econômica;UN;17,04;9,45;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-09-14
+CC00278;Prego 17x27 1kg - Linha Profissional;Ferragens;Fixação;Linha Profissional;UN;20,12;11,63;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-01-29
+CC00279;Prego 18x30 1kg - Linha Econômica;Ferragens;Fixação;Linha Econômica;UN;18,74;10,2;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-07-21
+CC00280;Prego 18x30 1kg - Linha Profissional;Ferragens;Fixação;Linha Profissional;UN;22,37;12,4;Ferramentas Goiás Atacado;5566778000186;2022-08-31
+CC00281;Prego 18x30 1kg - Linha Premium;Ferragens;Fixação;Linha Premium;UN;28,7;14,44;Ferramentas Goiás Atacado;5566778000186;2021-07-19
+CC00282;Prego 18x30 1kg - Marca Própria Cerrado;Ferragens;Fixação;Marca Própria Cerrado;UN;20,65;8,8;Ferramentas Goiás Atacado;05.566.778/0001-86;2023-11-14
+CC00283;Fechadura Externa - Linha Econômica;Ferragens;Fechaduras e Dobradiças;Linha Econômica;UN;77,54;40,23;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-07-19
+CC00284;Fechadura Externa - Linha Profissional;Ferragens;Fechaduras e Dobradiças;Linha Profissional;UN;89,67;50,29;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-07-02
+CC00285;Fechadura Externa - Linha Premium;Ferragens;Fechaduras e Dobradiças;Linha Premium;UN;115,39;58,78;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-11-19
+CC00286;Fechadura Externa - Marca Própria Cerrado;Ferragens;Fechaduras e Dobradiças;Marca Própria Cerrado;UN;81,31;35,35;Ferramentas Goiás Atacado;05.566.778/0001-86;2021-02-17
+CC00287;Fechadura Interna - Linha Econômica;Ferragens;Fechaduras e Dobradiças;Linha Econômica;UN;49,41;27,33;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-11-15
+CC00288;Fechadura Interna - Linha Profissional;Ferragens;Fechaduras e Dobradiças;Linha Profissional;UN;61,12;34,77;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-02-23
+CC00289;Fechadura Interna - Linha Premium;Ferragens;Fechaduras e Dobradiças;Linha Premium;UN;77,36;34,82;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-08-08
+CC00290;Dobradiça 3 pol (par) - Linha Econômica;Ferragens;Fechaduras e Dobradiças;Linha Econômica;UN;12,61;6,69;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-10-20
+CC00291;Dobradiça 3 pol (par) - Linha Profissional;Ferragens;Fechaduras e Dobradiças;Linha Profissional;UN;15,33;8,81;Ferramentas Goiás Atacado;5566778000186;2022-01-23
+CC00292;Dobradiça 3 pol (par) - Linha Premium;Ferragens;Fechaduras e Dobradiças;Linha Premium;UN;19,1;8,77;Ferramentas Goiás Atacado;5566778000186;2023-02-11
+CC00293;Dobradiça 3 pol (par) - Marca Própria Cerrado;Ferragens;Fechaduras e Dobradiças;Marca Própria Cerrado;UN;13,39;5,8;Ferramentas Goiás Atacado;05.566.778/0001-86;2019-10-23
+CC00294;Cadeado 40mm - Linha Econômica;Ferragens;Fechaduras e Dobradiças;Linha Econômica;UN;34,02;18,37;Ferramentas Goiás Atacado;5566778000186;2023-02-22
+CC00295;Cadeado 40mm - Linha Profissional;Ferragens;Fechaduras e Dobradiças;Linha Profissional;UN;41,08;20,54;Ferramentas Goiás Atacado;05.566.778/0001-86;2022-05-25
+CC00296;Cadeado 40mm - Linha Premium;Ferragens;Fechaduras e Dobradiças;Linha Premium;UN;50,61;23,88;Ferramentas Goiás Atacado;05.566.778/0001-86;2020-08-31

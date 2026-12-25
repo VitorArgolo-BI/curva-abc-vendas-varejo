@@ -1,0 +1,191 @@
+/// Cadastro de produtos, com a classificação ABC de 2025 calculada em colunas.
+table dProdutos
+
+	column 'Código Produto'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Código Produto
+
+	column Produto
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Produto
+
+	column Categoria
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Categoria
+
+	column Subcategoria
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Subcategoria
+
+	column Marca
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Marca
+
+	column Unidade
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Unidade
+
+	column 'Preço de Tabela 2024'
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: Preço de Tabela 2024
+
+	column 'Custo de Cadastro 2024'
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: Custo de Cadastro 2024
+
+	column Fornecedor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fornecedor
+
+	column 'CNPJ Fornecedor'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CNPJ Fornecedor
+
+	column 'Data de Cadastro'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Cadastro
+
+	/// Receita líquida do produto em 2025, em todas as lojas.
+	column 'Receita 2025' =
+			VAR Codigo = dProdutos[Código Produto]
+			RETURN
+			    SUMX (
+			        FILTER (
+			            fVendas,
+			            fVendas[Código Produto] = Codigo
+			                && fVendas[Data] >= DATE ( 2025, 1, 1 )
+			                && fVendas[Data] <= DATE ( 2025, 12, 31 )
+			        ),
+			        fVendas[Valor Líquido]
+			    ) + 0
+		dataType: double
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		summarizeBy: none
+
+	/// Lucro bruto do produto em 2025, em todas as lojas.
+	column 'Lucro 2025' =
+			VAR Codigo = dProdutos[Código Produto]
+			RETURN
+			    SUMX (
+			        FILTER (
+			            fVendas,
+			            fVendas[Código Produto] = Codigo
+			                && fVendas[Data] >= DATE ( 2025, 1, 1 )
+			                && fVendas[Data] <= DATE ( 2025, 12, 31 )
+			        ),
+			        fVendas[Valor Líquido] - fVendas[Valor Custo]
+			    ) + 0
+		dataType: double
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		summarizeBy: none
+
+	/// Lugar do produto no ranking de receita de 2025.
+	column 'Posição Receita 2025' =
+			VAR ValorAtual = dProdutos[Receita 2025]
+			RETURN
+			    COUNTROWS ( FILTER ( dProdutos, dProdutos[Receita 2025] > ValorAtual ) ) + 1
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+
+	/// Percentual acumulado da receita, do maior para o menor produto.
+	column 'Acumulado Receita 2025' =
+			VAR ValorAtual = dProdutos[Receita 2025]
+			VAR Acumulado =
+			    SUMX ( FILTER ( dProdutos, dProdutos[Receita 2025] >= ValorAtual ), dProdutos[Receita 2025] )
+			VAR Total = SUMX ( dProdutos, dProdutos[Receita 2025] )
+			RETURN
+			    DIVIDE ( Acumulado, Total )
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		summarizeBy: none
+
+	/// Percentual acumulado do lucro, do maior para o menor produto.
+	column 'Acumulado Lucro 2025' =
+			VAR ValorAtual = dProdutos[Lucro 2025]
+			VAR Acumulado =
+			    SUMX ( FILTER ( dProdutos, dProdutos[Lucro 2025] >= ValorAtual ), dProdutos[Lucro 2025] )
+			VAR Total = SUMX ( dProdutos, dProdutos[Lucro 2025] )
+			RETURN
+			    DIVIDE ( Acumulado, Total )
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		summarizeBy: none
+
+	/// A até 80% da receita acumulada, B até 95%, C no restante.
+	column 'Classe ABC Receita' =
+			SWITCH (
+			    TRUE (),
+			    dProdutos[Receita 2025] = 0, "Sem venda",
+			    dProdutos[Acumulado Receita 2025] <= 0.8, "A",
+			    dProdutos[Acumulado Receita 2025] <= 0.95, "B",
+			    "C"
+			)
+		dataType: string
+		summarizeBy: none
+
+	/// Mesma regra, aplicada ao lucro bruto.
+	column 'Classe ABC Lucro' =
+			SWITCH (
+			    TRUE (),
+			    dProdutos[Receita 2025] = 0, "Sem venda",
+			    dProdutos[Acumulado Lucro 2025] <= 0.8, "A",
+			    dProdutos[Acumulado Lucro 2025] <= 0.95, "B",
+			    "C"
+			)
+		dataType: string
+		summarizeBy: none
+
+	/// Sim quando o produto não teve nenhuma venda de julho a dezembro de 2025.
+	column 'Parado no 2º Semestre' =
+			VAR Codigo = dProdutos[Código Produto]
+			VAR Linhas =
+			    COUNTROWS (
+			        FILTER (
+			            fVendas,
+			            fVendas[Código Produto] = Codigo
+			                && fVendas[Data] >= DATE ( 2025, 7, 1 )
+			                && fVendas[Data] <= DATE ( 2025, 12, 31 )
+			        )
+			    )
+			RETURN
+			    IF ( ISBLANK ( Linhas ), "Sim", "Não" )
+		dataType: string
+		summarizeBy: none
+
+	partition dProdutos = m
+		mode: import
+		source =
+				let
+				    Fonte = fnLerCsv("produtos.csv"),
+				    // 1. A mesma categoria aparecia escrita de jeitos diferentes
+				    CategoriaPadronizada = Table.TransformColumns(Fonte, {{"categoria", each if _ = "Hidraulica" then "Hidráulica" else if _ = "ELETRICA" then "Elétrica" else _, type text}}),
+				    // 2. CNPJ que perdeu pontuação e zeros à esquerda: volta a ter 14 dígitos e formato 00.000.000/0000-00
+				    CnpjFormatado = Table.TransformColumns(CategoriaPadronizada, {{"cnpj_fornecedor", each
+				        let d = Text.PadStart(Text.Select(_, {"0".."9"}), 14, "0")
+				        in Text.Middle(d, 0, 2) & "." & Text.Middle(d, 2, 3) & "." & Text.Middle(d, 5, 3) & "/" & Text.Middle(d, 8, 4) & "-" & Text.Middle(d, 12, 2), type text}}),
+				    // 3. Custo em branco em 6 cadastros vira nulo. O custo usado nas medidas vem da venda, não do cadastro
+				    CustoNulo = Table.ReplaceValue(CnpjFormatado, "", null, Replacer.ReplaceValue, {"custo_unitario"}),
+				    TiposNumericos = Table.TransformColumnTypes(CustoNulo, {{"preco_tabela", type number}, {"custo_unitario", type number}}, "pt-BR"),
+				    DataConvertida = Table.TransformColumns(TiposNumericos, {{"data_cadastro", each Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
+				    NomesAmigaveis = Table.RenameColumns(DataConvertida, {
+				        {"cod_produto", "Código Produto"}, {"descricao", "Produto"}, {"categoria", "Categoria"}, {"subcategoria", "Subcategoria"},
+				        {"marca", "Marca"}, {"unidade", "Unidade"}, {"preco_tabela", "Preço de Tabela 2024"}, {"custo_unitario", "Custo de Cadastro 2024"},
+				        {"fornecedor", "Fornecedor"}, {"cnpj_fornecedor", "CNPJ Fornecedor"}, {"data_cadastro", "Data de Cadastro"}})
+				in
+				    NomesAmigaveis

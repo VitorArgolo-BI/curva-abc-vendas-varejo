@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CasaCerrado"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "938a9a8a-8fd8-47dc-b087-436bb79e2de5"
+  }
+}

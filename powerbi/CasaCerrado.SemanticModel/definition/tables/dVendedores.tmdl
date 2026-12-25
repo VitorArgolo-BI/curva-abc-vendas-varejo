@@ -1,0 +1,47 @@
+/// Cadastro dos 12 vendedores, mais a linha Não Informado.
+table dVendedores
+
+	column 'Código Vendedor'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Código Vendedor
+
+	column Vendedor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Vendedor
+
+	column 'Código Loja Vendedor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Loja Vendedor
+
+	column 'Data de Admissão'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Admissão
+
+	/// Nome da loja onde o vendedor trabalha.
+	column 'Loja do Vendedor' =
+			LOOKUPVALUE ( dLojas[Loja], dLojas[Código Loja], dVendedores[Código Loja Vendedor] )
+		dataType: string
+		summarizeBy: none
+
+	partition dVendedores = m
+		mode: import
+		source =
+				let
+				    Fonte = fnLerCsv("vendedores.csv"),
+				    // 1. Espaços sobrando e nomes fora do padrão de maiúsculas
+				    NomePadronizado = Table.TransformColumns(Fonte, {{"nome_vendedor", each Text.Proper(Text.Trim(_), "pt-BR"), type text}}),
+				    DataConvertida = Table.TransformColumns(NomePadronizado, {{"data_admissao", each Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
+				    // 2. Linha que recebe as vendas registradas sem vendedor
+				    ComNaoInformado = Table.InsertRows(DataConvertida, Table.RowCount(DataConvertida),
+				        {[cod_vendedor = "NAO_INFORMADO", nome_vendedor = "Não Informado", cod_loja = null, data_admissao = null]}),
+				    NomesAmigaveis = Table.RenameColumns(ComNaoInformado, {
+				        {"cod_vendedor", "Código Vendedor"}, {"nome_vendedor", "Vendedor"}, {"cod_loja", "Código Loja Vendedor"}, {"data_admissao", "Data de Admissão"}})
+				in
+				    NomesAmigaveis

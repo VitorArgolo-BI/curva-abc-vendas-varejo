@@ -1,0 +1,60 @@
+/// Cadastro das 3 lojas.
+table dLojas
+
+	column 'Código Loja'
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Código Loja
+
+	column Loja
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Loja
+
+	column CNPJ
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CNPJ
+
+	column Cidade
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Cidade
+
+	column UF
+		dataType: string
+		summarizeBy: none
+		sourceColumn: UF
+
+	column Bairro
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Bairro
+
+	column 'Data de Inauguração'
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data de Inauguração
+
+	column 'Área m²'
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Área m²
+
+	partition dLojas = m
+		mode: import
+		source =
+				let
+				    Fonte = fnLerCsv("lojas.csv"),
+				    CidadeCorrigida = Table.ReplaceValue(Fonte, "Aparecida de Goiania", "Aparecida de Goiânia", Replacer.ReplaceValue, {"cidade"}),
+				    NomeCurto = Table.TransformColumns(CidadeCorrigida, {{"nome_loja", each Text.Replace(_, "Casa Cerrado ", ""), type text}}),
+				    AreaNumerica = Table.TransformColumnTypes(NomeCurto, {{"area_m2", Int64.Type}}, "pt-BR"),
+				    DataConvertida = Table.TransformColumns(AreaNumerica, {{"data_inauguracao", each Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
+				    NomesAmigaveis = Table.RenameColumns(DataConvertida, {
+				        {"cod_loja", "Código Loja"}, {"nome_loja", "Loja"}, {"cnpj", "CNPJ"}, {"cidade", "Cidade"}, {"uf", "UF"},
+				        {"bairro", "Bairro"}, {"data_inauguracao", "Data de Inauguração"}, {"area_m2", "Área m²"}})
+				in
+				    NomesAmigaveis

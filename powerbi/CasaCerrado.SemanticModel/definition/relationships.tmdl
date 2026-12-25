@@ -1,0 +1,15 @@
+relationship 'Vendas por Data'
+	fromColumn: fVendas.Data
+	toColumn: dCalendario.Data
+
+relationship 'Vendas por Produto'
+	fromColumn: fVendas.'Código Produto'
+	toColumn: dProdutos.'Código Produto'
+
+relationship 'Vendas por Loja'
+	fromColumn: fVendas.'Código Loja'
+	toColumn: dLojas.'Código Loja'
+
+relationship 'Vendas por Vendedor'
+	fromColumn: fVendas.'Código Vendedor'
+	toColumn: dVendedores.'Código Vendedor'

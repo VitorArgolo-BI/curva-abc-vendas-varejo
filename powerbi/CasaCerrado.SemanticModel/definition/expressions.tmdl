@@ -1,0 +1,15 @@
+/// Endereço dos CSVs: a pasta do GitHub ou uma pasta do computador, terminada em barra. Ex.: C:\Projetos\curva-abc-vendas-varejo\dados\brutos\
+expression FonteDados = "https://raw.githubusercontent.com/VitorArgolo-BI/curva-abc-vendas-varejo/main/dados/brutos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+/// Lê um CSV no padrão brasileiro (separador ponto e vírgula, UTF-8) e promove o cabeçalho.
+expression fnLerCsv =
+		(arquivo as text) as table =>
+		let
+		    Conteudo = if Text.StartsWith(FonteDados, "http")
+		        then Web.Contents(FonteDados & arquivo)
+		        else File.Contents(FonteDados & arquivo),
+		    Csv = Csv.Document(Conteudo, [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Cabecalho = Table.PromoteHeaders(Csv, [PromoteAllScalars = true]),
+		    SemMarcaUtf8 = Table.TransformColumnNames(Cabecalho, each Text.Replace(_, "#(FEFF)", ""))
+		in
+		    SemMarcaUtf8

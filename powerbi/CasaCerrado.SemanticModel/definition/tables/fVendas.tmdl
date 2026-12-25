@@ -1,0 +1,126 @@
+/// Tabela fato: uma linha por item vendido. Já limpa: sem duplicatas e sem os 12 erros de digitação de quantidade.
+table fVendas
+
+	column 'ID Item'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ID Item
+
+	column Cupom
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Cupom
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: Data
+
+	column 'Código Loja'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Loja
+
+	column 'Código Vendedor'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Vendedor
+
+	column 'Código Produto'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Código Produto
+
+	column Quantidade
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: Quantidade
+
+	column 'Preço Unitário'
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: Preço Unitário
+
+	column 'Desconto Item'
+		dataType: double
+		formatString: 0.0%;-0.0%;0.0%
+		summarizeBy: none
+		sourceColumn: Desconto Item
+
+	column 'Custo Unitário'
+		dataType: double
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: Custo Unitário
+
+	column 'Forma de Pagamento'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Forma de Pagamento
+
+	column 'Tipo de Movimento'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tipo de Movimento
+
+	column 'Valor Tabela'
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: Valor Tabela
+
+	column 'Valor Líquido'
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: Valor Líquido
+
+	column 'Valor Custo'
+		dataType: double
+		isHidden
+		summarizeBy: sum
+		sourceColumn: Valor Custo
+
+	partition fVendas = m
+		mode: import
+		source =
+				let
+				    Fonte = fnLerCsv("vendas.csv"),
+				    // 1. A exportação repetiu algumas linhas inteiras
+				    SemDuplicatas = Table.Distinct(Fonte),
+				    // 2. Código de produto com espaço no fim ou em minúsculas
+				    CodigoPadronizado = Table.TransformColumns(SemDuplicatas, {{"cod_produto", each Text.Upper(Text.Trim(_)), type text}}),
+				    // 3. Vendedor em branco vira um cadastro explícito, para a venda não sumir da análise
+				    VendedorPreenchido = Table.TransformColumns(CodigoPadronizado, {{"cod_vendedor", each if _ = null or _ = "" then "NAO_INFORMADO" else _, type text}}),
+				    // 4. Datas em dois formatos: aaaa-mm-dd e dd/mm/aaaa
+				    DataConvertida = Table.TransformColumns(VendedorPreenchido, {{"data_venda", each if Text.Contains(_, "/")
+				        then Date.FromText(_, [Format = "dd/MM/yyyy", Culture = "pt-BR"])
+				        else Date.FromText(_, [Format = "yyyy-MM-dd", Culture = "pt-BR"]), type date}}),
+				    // 5. Alguns preços vieram como texto, com "R$ " na frente
+				    PrecoSemSimbolo = Table.TransformColumns(DataConvertida, {{"preco_unitario", each Text.Replace(_, "R$ ", ""), type text}}),
+				    // 6. Tipos numéricos com vírgula decimal
+				    TiposDefinidos = Table.TransformColumnTypes(PrecoSemSimbolo, {
+				        {"id_item", Int64.Type}, {"id_venda", Int64.Type}, {"quantidade", Int64.Type},
+				        {"preco_unitario", type number}, {"desconto_pct", type number}, {"custo_unitario", type number}}, "pt-BR"),
+				    // 7. Quantidade multiplicada por 100 na digitação (12 casos): a maior quantidade legítima é 30
+				    SemErroDigitacao = Table.SelectRows(TiposDefinidos, each Number.Abs([quantidade]) < 100),
+				    // 8. Devoluções ficam na base, identificadas
+				    TipoMovimento = Table.AddColumn(SemErroDigitacao, "Tipo de Movimento", each if [quantidade] < 0 then "Devolução" else "Venda", type text),
+				    // 9. Valores da linha usados nas medidas
+				    ValorTabela = Table.AddColumn(TipoMovimento, "Valor Tabela", each [quantidade] * [preco_unitario], type number),
+				    ValorLiquido = Table.AddColumn(ValorTabela, "Valor Líquido", each [Valor Tabela] * (1 - [desconto_pct]), type number),
+				    ValorCusto = Table.AddColumn(ValorLiquido, "Valor Custo", each [quantidade] * [custo_unitario], type number),
+				    NomesAmigaveis = Table.RenameColumns(ValorCusto, {
+				        {"id_item", "ID Item"}, {"id_venda", "Cupom"}, {"data_venda", "Data"}, {"cod_loja", "Código Loja"},
+				        {"cod_vendedor", "Código Vendedor"}, {"cod_produto", "Código Produto"}, {"quantidade", "Quantidade"},
+				        {"preco_unitario", "Preço Unitário"}, {"desconto_pct", "Desconto Item"}, {"custo_unitario", "Custo Unitário"},
+				        {"forma_pagamento", "Forma de Pagamento"}})
+				in
+				    NomesAmigaveis

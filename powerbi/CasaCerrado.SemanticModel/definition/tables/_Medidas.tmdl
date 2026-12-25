@@ -1,0 +1,133 @@
+/// Tabela auxiliar que reúne todas as medidas do relatório.
+table _Medidas
+
+	/// Valor vendido depois dos descontos. Devoluções entram com sinal negativo.
+	measure 'Receita Líquida' =
+			SUM ( fVendas[Valor Líquido] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 1 Resultado
+
+	/// Custo da mercadoria vendida.
+	measure CMV =
+			SUM ( fVendas[Valor Custo] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 1 Resultado
+
+	/// Receita líquida menos CMV.
+	measure 'Lucro Bruto' =
+			[Receita Líquida] - [CMV]
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 1 Resultado
+
+	/// Parte da receita que sobra depois do custo da mercadoria.
+	measure 'Margem Bruta %' =
+			DIVIDE ( [Lucro Bruto], [Receita Líquida] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 1 Resultado
+
+	/// Quanto a venda valeria sem nenhum desconto.
+	measure 'Receita de Tabela' =
+			SUM ( fVendas[Valor Tabela] )
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 2 Desconto
+
+	/// Valor abatido em descontos.
+	measure 'Desconto R$' =
+			[Receita de Tabela] - [Receita Líquida]
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 2 Desconto
+
+	/// Desconto ponderado pelo valor da venda, e não a média simples das linhas.
+	measure 'Desconto %' =
+			DIVIDE ( [Desconto R$], [Receita de Tabela] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 2 Desconto
+
+	/// Quantidade de vendas distintas.
+	measure Cupons =
+			DISTINCTCOUNT ( fVendas[Cupom] )
+		formatString: #,0
+		displayFolder: 3 Volume
+
+	/// Receita líquida por cupom.
+	measure 'Ticket Médio' =
+			DIVIDE ( [Receita Líquida], [Cupons] )
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 3 Volume
+
+	/// Quantidade de produtos distintos com movimento no período.
+	measure 'Produtos Vendidos' =
+			DISTINCTCOUNT ( fVendas[Código Produto] )
+		formatString: #,0
+		displayFolder: 3 Volume
+
+	/// Receita do mesmo período do ano anterior. Exige um único ano no filtro.
+	measure 'Receita Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Receita Líquida], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 4 Comparação
+
+	/// Crescimento da receita sobre o ano anterior.
+	measure 'Receita Var %' =
+			DIVIDE ( [Receita Líquida] - [Receita Ano Anterior], [Receita Ano Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparação
+
+	/// Lucro bruto do mesmo período do ano anterior.
+	measure 'Lucro Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Lucro Bruto], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: "R$"\ #,0;-"R$"\ #,0;"R$"\ #,0
+		displayFolder: 4 Comparação
+
+	/// Variação do lucro bruto sobre o ano anterior.
+	measure 'Lucro Var %' =
+			DIVIDE ( [Lucro Bruto] - [Lucro Ano Anterior], [Lucro Ano Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparação
+
+	/// Margem bruta do mesmo período do ano anterior.
+	measure 'Margem Ano Anterior %' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Margem Bruta %], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparação
+
+	/// Peso no total dos produtos selecionados.
+	measure '% da Receita' =
+			DIVIDE (
+			    [Receita Líquida],
+			    CALCULATE ( [Receita Líquida], ALLSELECTED ( dProdutos ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 Curva ABC
+
+	/// Receita acumulada de 2025 até o produto, do maior para o menor.
+	measure '% Acumulado' =
+			IF (
+			    NOT ISBLANK ( [Receita Líquida] ),
+			    MAX ( dProdutos[Acumulado Receita 2025] )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 5 Curva ABC
+
+	column Auxiliar
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Auxiliar
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				    Fonte = #table(type table [Auxiliar = text], {})
+				in
+				    Fonte
