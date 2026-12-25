@@ -1,5 +1,5 @@
-/// Endereço dos CSVs: a pasta do GitHub ou uma pasta do computador, terminada em barra. Ex.: C:\Projetos\curva-abc-vendas-varejo\dados\brutos\
-expression FonteDados = "https://raw.githubusercontent.com/VitorArgolo-BI/curva-abc-vendas-varejo/main/dados/brutos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+/// Endereço dos CSVs: a pasta do GitHub ou uma pasta do computador, terminada em barra. Ex.: C:\Projetos\casa-cerrado-vendas\dados\brutos\
+expression FonteDados = "https://raw.githubusercontent.com/VitorArgolo-BI/casa-cerrado-vendas/main/dados/brutos/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 
 /// Lê um CSV no padrão brasileiro (separador ponto e vírgula, UTF-8) e promove o cabeçalho.
 expression fnLerCsv =
