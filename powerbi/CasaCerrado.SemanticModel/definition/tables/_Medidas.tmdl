@@ -100,6 +100,134 @@ table _Medidas
 		formatString: 0.0%;-0.0%;0.0%
 		displayFolder: 4 Comparação
 
+	/// Desconto do mesmo período do ano anterior.
+	measure 'Desconto Ano Anterior %' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Desconto %], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparação
+
+	/// Ticket médio do mesmo período do ano anterior.
+	measure 'Ticket Ano Anterior' =
+			IF (
+			    HASONEVALUE ( dCalendario[Ano] ),
+			    CALCULATE ( [Ticket Médio], SAMEPERIODLASTYEAR ( dCalendario[Data] ) )
+			)
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		displayFolder: 4 Comparação
+
+	/// Diferença do lucro bruto, em reais, sobre o ano anterior.
+	measure 'Lucro Var R$' =
+			IF ( NOT ISBLANK ( [Lucro Ano Anterior] ), [Lucro Bruto] - [Lucro Ano Anterior] )
+		formatString: +#,0;-#,0;0
+		displayFolder: 4 Comparação
+
+	/// Diferença da margem bruta em pontos percentuais.
+	measure 'Margem Var p.p.' =
+			IF ( NOT ISBLANK ( [Margem Ano Anterior %] ), 100 * ( [Margem Bruta %] - [Margem Ano Anterior %] ) )
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 4 Comparação
+
+	/// Diferença do desconto em pontos percentuais.
+	measure 'Desconto Var p.p.' =
+			IF ( NOT ISBLANK ( [Desconto Ano Anterior %] ), 100 * ( [Desconto %] - [Desconto Ano Anterior %] ) )
+		formatString: +0.0" p.p.";-0.0" p.p.";0.0" p.p."
+		displayFolder: 4 Comparação
+
+	/// Variação do ticket médio sobre o ano anterior.
+	measure 'Ticket Var %' =
+			DIVIDE ( [Ticket Médio] - [Ticket Ano Anterior], [Ticket Ano Anterior] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparação
+
+	/// Marca março de 2025, mês em que a campanha dos Básicos começou.
+	measure 'Margem no Início da Campanha' =
+			IF (
+			    SELECTEDVALUE ( dCalendario[Ano] ) = 2025
+			        && SELECTEDVALUE ( dCalendario[Mês Número] ) = 3,
+			    [Margem Bruta %]
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 4 Comparação
+
+	/// Texto de apoio do cartão: receita no ano anterior.
+	measure 'Texto Receita' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Receita Ano Anterior]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & "R$ " & FORMAT ( Valor / 1000000, "0.00", "pt-BR" ) & " mi"
+			    )
+		displayFolder: 6 Aparência
+
+	/// Texto de apoio do cartão: lucro bruto no ano anterior.
+	measure 'Texto Lucro' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Lucro Ano Anterior]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & "R$ " & FORMAT ( Valor / 1000000, "0.00", "pt-BR" ) & " mi"
+			    )
+		displayFolder: 6 Aparência
+
+	/// Texto de apoio do cartão: margem no ano anterior.
+	measure 'Texto Margem' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Margem Ano Anterior %]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & FORMAT ( Valor, "0.0%", "pt-BR" )
+			    )
+		displayFolder: 6 Aparência
+
+	/// Texto de apoio do cartão: desconto no ano anterior.
+	measure 'Texto Desconto' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Desconto Ano Anterior %]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & FORMAT ( Valor, "0.0%", "pt-BR" )
+			    )
+		displayFolder: 6 Aparência
+
+	/// Texto de apoio do cartão: ticket médio no ano anterior.
+	measure 'Texto Ticket' =
+			VAR AnoAnterior = SELECTEDVALUE ( dCalendario[Ano] ) - 1
+			VAR Valor = [Ticket Ano Anterior]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( Valor ),
+			        AnoAnterior & ": " & "R$ " & FORMAT ( Valor, "0", "pt-BR" )
+			    )
+		displayFolder: 6 Aparência
+
+	/// Barro para perda e verde para ganho de lucro.
+	measure 'Cor da Variação' =
+			IF ( [Lucro Var R$] < 0, "#D2562B", "#007A5E" )
+		displayFolder: 6 Aparência
+
+	/// Cada loja tem sempre a mesma cor no relatório.
+	measure 'Cor da Loja' =
+			SWITCH (
+			    SELECTEDVALUE ( dVendedores[Loja do Vendedor] ),
+			    "Campinas", "#007A5E",
+			    "Aparecida", "#E5A823",
+			    "Trindade", "#D2562B",
+			    "#8FA59C"
+			)
+		displayFolder: 6 Aparência
+
+	/// Texto branco sobre as células escuras do mapa de calor.
+	measure 'Cor do Texto da Margem' =
+			IF ( [Margem Bruta %] > 0.3, "#FFFFFF", "#14231F" )
+		displayFolder: 6 Aparência
+
 	/// Peso no total dos produtos selecionados.
 	measure '% da Receita' =
 			DIVIDE (

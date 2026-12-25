@@ -18,13 +18,14 @@ from matplotlib.ticker import FuncFormatter
 RAIZ = Path(__file__).resolve().parent.parent
 IMAGENS = RAIZ / "imagens"
 IMAGENS.mkdir(exist_ok=True)
-AZUL, LARANJA, VERDE, CINZA, TEXTO, APOIO = "#257DE0", "#F47230", "#00B894", "#A3A3A3", "#191919", "#5F5F5F"
+# Mesmas cores do painel
+VERDE, BARRO, IPE, TEXTO, APOIO = "#007A5E", "#D2562B", "#E5A823", "#14231F", "#5C6F69"
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 plt.rcParams.update({
     "font.size": 11, "text.color": TEXTO, "axes.labelcolor": APOIO, "xtick.color": APOIO, "ytick.color": APOIO,
-    "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#CFCFCF",
-    "axes.grid": True, "grid.color": "#ECECEC", "axes.axisbelow": True,
+    "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#C6D1CC",
+    "axes.grid": True, "grid.color": "#DCE4E0", "axes.axisbelow": True,
 })
 pct = FuncFormatter(lambda x, _: f"{x:.0f}%")
 
@@ -62,7 +63,7 @@ def indicadores(grupo):
 lucro = v.pivot_table(index="categoria", columns="ano", values="lucro", aggfunc="sum")
 dif = ((lucro[2025] - lucro[2024]) / 1000).sort_values(ascending=False)
 fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-barras = ax.barh(dif.index, dif, color=[LARANJA if x < 0 else AZUL for x in dif], height=0.6)
+barras = ax.barh(dif.index, dif, color=[BARRO if x < 0 else VERDE for x in dif], height=0.6)
 ax.bar_label(barras, [("+" if x > 0 else "−") + br(abs(x), 0) for x in dif], padding=4)
 ax.axvline(0, color=APOIO, lw=1)
 ax.set_xlim(-470, 90)
@@ -73,7 +74,7 @@ salvar(fig, "Só os Básicos perderam lucro em 2025", "01-lucro-por-categoria.pn
 # 2. Básicos em 2025: margem e desconto por mês
 m = indicadores(v25[v25["categoria"] == "Básicos"].groupby("mes"))
 fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-for coluna, cor, nome in [("margem", AZUL, "Margem bruta"), ("desconto", LARANJA, "Desconto")]:
+for coluna, cor, nome in [("margem", VERDE, "Margem bruta"), ("desconto", BARRO, "Desconto")]:
     ax.plot(MESES, m[coluna], color=cor, lw=2, marker="o", ms=6)
     ax.annotate(f"{nome}\n{br(m[coluna].iloc[-1])}%", (11, m[coluna].iloc[-1]), xytext=(12, 0),
                 textcoords="offset points", va="center")
@@ -89,11 +90,11 @@ r = v25.groupby("cod_produto")["receita"].sum().sort_values(ascending=False)
 acum = 100 * r.cumsum() / r.sum()
 fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
 x = range(1, len(r) + 1)
-ax.plot(x, acum, color=AZUL, lw=2)
+ax.plot(x, acum, color=VERDE, lw=2)
 inicio = 0
 for classe, limite, alfa in [("A", 80, 0.30), ("B", 95, 0.18), ("C", 101, 0.08)]:
     fim = int((acum <= limite).sum())
-    ax.fill_between(x[max(inicio - 1, 0):fim], acum.iloc[max(inicio - 1, 0):fim], color=AZUL, alpha=alfa, lw=0)
+    ax.fill_between(x[max(inicio - 1, 0):fim], acum.iloc[max(inicio - 1, 0):fim], color=VERDE, alpha=alfa, lw=0)
     ax.text((inicio + fim) / 2, 12, f"Classe {classe}\n{fim - inicio} produtos", ha="center", fontweight="bold")
     inicio = fim
 ax.set_ylim(0, 104)
@@ -106,7 +107,7 @@ salvar(fig, "60 dos 290 produtos fazem 80% da receita", "03-curva-abc.png")
 # 4. Desconto e margem por vendedor
 g = indicadores(v25[v25["cod_vendedor"] != "NAO_INFORMADO"].groupby(["nome_loja", "nome_vendedor"])).reset_index()
 fig, ax = plt.subplots(figsize=(9, 4.3), layout="constrained")
-for loja, cor in [("Campinas", AZUL), ("Trindade", LARANJA), ("Aparecida", VERDE)]:
+for loja, cor in [("Campinas", VERDE), ("Trindade", BARRO), ("Aparecida", IPE)]:
     d = g[g["nome_loja"].str.endswith(loja)]
     ax.scatter(d["desconto"], d["margem"], s=90, color=cor, edgecolor="white", lw=1.5, label=loja)
 for d in g[g["desconto"] > 5].itertuples():

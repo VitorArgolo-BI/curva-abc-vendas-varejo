@@ -4,7 +4,7 @@
 
 Análise de dois anos de vendas da Casa Cerrado, uma rede fictícia com 3 lojas de materiais de construção na Grande Goiânia: 97 mil itens vendidos, 296 produtos e 12 vendedores. Empresa, pessoas e dados são fictícios.
 
-![Variação do lucro bruto por categoria](imagens/01-lucro-por-categoria.png)
+![Prévia da página Visão executiva do painel](imagens/painel-1-visao-executiva.png)
 
 ## O problema
 
@@ -31,11 +31,25 @@ A diretoria percebeu que as vendas subiram, mas sobrou menos dinheiro. As pergun
 - **Trindade dá 2,5 vezes mais desconto.** Foram 9,1% em 2025, contra 3,6% nas outras lojas. Um único vendedor dá 15,2% e opera com margem de 10,0%.
 - **As vendas ficam acima da média de maio a outubro**, com pico em julho e agosto, e **36 produtos** não venderam nada no segundo semestre de 2025.
 
+![Variação do lucro bruto por categoria](imagens/01-lucro-por-categoria.png)
+
 ![Margem e desconto dos Básicos por mês](imagens/02-campanha-basicos.png)
 
 ![Curva ABC de receita](imagens/03-curva-abc.png)
 
 ![Desconto e margem por vendedor](imagens/04-vendedores.png)
+
+## O painel
+
+São 4 páginas com a mesma identidade: verde para resultado, cor de barro para perda e alerta, amarelo-ipê para destaque. Cada loja tem sempre a mesma cor.
+
+| Curva ABC | Lojas e vendedores |
+| --- | --- |
+| ![Prévia da página Curva ABC](imagens/painel-2-curva-abc.png) | ![Prévia da página Lojas e vendedores](imagens/painel-3-lojas-e-vendedores.png) |
+
+![Prévia da página Campanha e mix](imagens/painel-4-campanha-e-mix.png)
+
+As imagens do painel são prévias do layout, montadas com os números deste projeto. Não são capturas do Power BI Desktop, onde fontes e espaçamentos podem variar um pouco.
 
 ## Recomendações
 
@@ -52,7 +66,7 @@ Os valores são simulações simples e não devem ser somados: preço maior ou d
 1. **Limpeza (Power Query e Python):** 585 linhas duplicadas, datas em dois formatos, preços gravados como texto, códigos fora do padrão e 12 quantidades digitadas 100 vezes maiores.
 2. **Consultas (SQL):** 8 perguntas de negócio em SQLite, com JOIN, CTE, HAVING, CASE e funções de janela.
 3. **Curva ABC (Excel):** classificação por fórmulas, com limites editáveis.
-4. **Modelo e painel (Power BI):** esquema estrela com 1 tabela fato e 4 dimensões, 17 medidas DAX e 4 páginas.
+4. **Modelo e painel (Power BI):** esquema estrela com 1 tabela fato e 4 dimensões, 32 medidas DAX (24 de análise e 8 de apoio visual) e 4 páginas.
 
 As decisões de tratamento estão comentadas em [`scripts/montar_sqlite.py`](scripts/montar_sqlite.py) e nas etapas do Power Query. Usei IA como apoio na construção do código e do painel.
 
@@ -66,7 +80,7 @@ excel/           curva ABC com fórmulas
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
 scripts/         geração da base, limpeza, planilha, gráficos e conferência
 docs/            números de conferência entre SQL e Power BI
-imagens/         gráficos deste README
+imagens/         gráficos e prévias do painel usados neste README
 ```
 
 ## Como abrir o painel
