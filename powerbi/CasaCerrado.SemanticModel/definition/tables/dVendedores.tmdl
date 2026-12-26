@@ -30,6 +30,27 @@ table dVendedores
 		dataType: string
 		summarizeBy: none
 
+	/// Nome de quem passou de 5% de desconto em 2025. Os demais aparecem juntos, por loja.
+	column 'Vendedor em Destaque' =
+			VAR Codigo = dVendedores[Código Vendedor]
+			VAR Vendas2025 =
+			    FILTER (
+			        fVendas,
+			        fVendas[Código Vendedor] = Codigo
+			            && fVendas[Data] >= DATE ( 2025, 1, 1 )
+			            && fVendas[Data] <= DATE ( 2025, 12, 31 )
+			    )
+			VAR Desconto =
+			    1 - DIVIDE ( SUMX ( Vendas2025, fVendas[Valor Líquido] ), SUMX ( Vendas2025, fVendas[Valor Tabela] ) )
+			RETURN
+			    IF (
+			        Desconto > 0.05,
+			        dVendedores[Vendedor],
+			        "Demais de " & dVendedores[Loja do Vendedor]
+			    )
+		dataType: string
+		summarizeBy: none
+
 	partition dVendedores = m
 		mode: import
 		source =

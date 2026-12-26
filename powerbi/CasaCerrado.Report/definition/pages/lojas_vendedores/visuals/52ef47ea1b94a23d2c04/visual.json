@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "52ef47ea1b94a23d2c04",
   "position": {
-    "x": 932,
-    "y": 178,
+    "x": 580,
+    "y": 120,
     "z": 16000,
-    "height": 24,
-    "width": 316,
+    "height": 56,
+    "width": 130,
     "tabOrder": 16000
   },
   "visual": {
@@ -23,39 +23,12 @@
                       "Entity": "_Medidas"
                     }
                   },
-                  "Property": "Texto Receita"
+                  "Property": "Receita Líquida"
                 }
               },
-              "queryRef": "_Medidas.Texto Receita",
-              "nativeQueryRef": "Texto Receita"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Texto Desconto"
-                }
-              },
-              "queryRef": "_Medidas.Texto Desconto",
-              "nativeQueryRef": "Texto Desconto"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "Texto Margem"
-                }
-              },
-              "queryRef": "_Medidas.Texto Margem",
-              "nativeQueryRef": "Texto Margem"
+              "queryRef": "_Medidas.Receita Líquida",
+              "nativeQueryRef": "Receita Líquida",
+              "displayName": "Receita"
             }
           ]
         }
@@ -68,14 +41,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "17D"
                 }
               }
             },
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Segoe UI'"
+                  "Value": "'wf_standard-font, helvetica, arial, sans-serif'"
                 }
               }
             },
@@ -84,7 +57,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5C6F69'"
+                      "Value": "'#14231F'"
                     }
                   }
                 }
@@ -93,7 +66,7 @@
             "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -110,6 +83,20 @@
                   "Value": "' '"
                 }
               }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000000D"
+                }
+              }
+            },
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
             }
           },
           "selector": {
@@ -123,7 +110,39 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'aboveValue'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#5C6F69'"
+                    }
+                  }
+                }
+              }
+            },
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
                 }
               }
             }
@@ -136,7 +155,35 @@
       "padding": [
         {
           "properties": {
-            "paddingUniform": {
+            "paddingIndividual": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "topMargin": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "bottomMargin": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "leftMargin": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "rightMargin": {
               "expr": {
                 "Literal": {
                   "Value": "0L"
@@ -172,6 +219,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
                 }
               }
             }
@@ -226,7 +280,7 @@
             "columnCount": {
               "expr": {
                 "Literal": {
-                  "Value": "3L"
+                  "Value": "1L"
                 }
               }
             },
@@ -345,13 +399,26 @@
           }
         }
       ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "general": [
         {
           "properties": {
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Ano anterior na loja Trindade'"
+                  "Value": "'Receita da loja Aparecida'"
                 }
               }
             }
@@ -405,7 +472,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "'Trindade'"
+                          "Value": "'Aparecida'"
                         }
                       }
                     ]

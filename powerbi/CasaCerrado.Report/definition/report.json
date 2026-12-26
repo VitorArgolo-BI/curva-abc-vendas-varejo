@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "CasaCerrado-b85f2d17.json",
+      "name": "CasaCerrado-4e90c6ab.json",
       "reportVersionAtImport": {
         "visual": "2.11.0",
         "report": "3.4.0",
@@ -37,8 +37,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "CasaCerrado-b85f2d17.json",
-          "path": "CasaCerrado-b85f2d17.json",
+          "name": "CasaCerrado-4e90c6ab.json",
+          "path": "CasaCerrado-4e90c6ab.json",
           "type": "CustomTheme"
         },
         {
@@ -47,13 +47,13 @@
           "type": "Image"
         },
         {
-          "name": "fundo-curva-abc-143984708675595.png",
-          "path": "fundo-curva-abc-143984708675595.png",
+          "name": "fundo-curva-abc-154863427331479.png",
+          "path": "fundo-curva-abc-154863427331479.png",
           "type": "Image"
         },
         {
-          "name": "fundo-lojas-vendedores-241956799593146.png",
-          "path": "fundo-lojas-vendedores-241956799593146.png",
+          "name": "fundo-lojas-vendedores-157300322283850.png",
+          "path": "fundo-lojas-vendedores-157300322283850.png",
           "type": "Image"
         },
         {

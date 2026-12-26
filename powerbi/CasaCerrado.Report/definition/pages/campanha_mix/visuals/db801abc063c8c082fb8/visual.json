@@ -3,10 +3,10 @@
   "name": "db801abc063c8c082fb8",
   "position": {
     "x": 872,
-    "y": 412,
+    "y": 408,
     "z": 10000,
-    "height": 270,
-    "width": 364,
+    "height": 280,
+    "width": 368,
     "tabOrder": 10000
   },
   "visual": {
@@ -22,7 +22,19 @@
                     "value": "O que fazer",
                     "textStyle": {
                       "fontFamily": "DIN",
-                      "fontSize": "14pt",
+                      "fontSize": "15pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#FFFFFF"
                     }
                   }
@@ -34,7 +46,7 @@
                     "value": "1. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
                       "color": "#E5A823"
                     }
                   },
@@ -42,7 +54,31 @@
                     "value": "Encerrar ou renegociar a campanha dos Básicos",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "     até R$ 287 mil",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "11pt",
+                      "color": "#E5A823"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#FFFFFF"
                     }
                   }
@@ -54,15 +90,39 @@
                     "value": "2. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
                       "color": "#E5A823"
                     }
                   },
                   {
-                    "value": "Repassar o aumento de custo de cimento, aço e agregados",
+                    "value": "Repassar o aumento de custo dos Básicos",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "     até R$ 311 mil",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "11pt",
+                      "color": "#E5A823"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#FFFFFF"
                     }
                   }
@@ -74,7 +134,7 @@
                     "value": "3. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
                       "color": "#E5A823"
                     }
                   },
@@ -82,7 +142,31 @@
                     "value": "Exigir aprovação para desconto acima de 5%",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "     R$ 83 mil",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "11pt",
+                      "color": "#E5A823"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#FFFFFF"
                     }
                   }
@@ -94,7 +178,7 @@
                     "value": "4. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
                       "color": "#E5A823"
                     }
                   },
@@ -102,7 +186,19 @@
                     "value": "Montar kits de Básicos com hidráulica e elétrica",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
                       "color": "#FFFFFF"
                     }
                   }
@@ -114,7 +210,7 @@
                     "value": "5. ",
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
                       "color": "#E5A823"
                     }
                   },
@@ -122,8 +218,32 @@
                     "value": "Liquidar os 36 produtos parados",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "10.5pt",
+                      "fontSize": "11pt",
                       "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "4pt",
+                      "color": "#FFFFFF"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Valores simulados sobre 2025, com o mesmo volume. Não devem ser somados.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#B9CDC6"
                     }
                   }
                 ]
@@ -195,6 +315,19 @@
         }
       ],
       "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
         {
           "properties": {
             "show": {
