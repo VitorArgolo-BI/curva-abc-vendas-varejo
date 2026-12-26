@@ -4,7 +4,7 @@
 
 Análise de dois anos de vendas da Casa Cerrado, uma rede fictícia com 3 lojas de materiais de construção na Grande Goiânia: 97 mil itens vendidos, 296 produtos e 12 vendedores. Empresa, pessoas e dados são fictícios.
 
-![Prévia da página Visão executiva do painel](imagens/painel-1-visao-executiva.png)
+![Captura da página Visão executiva no Power BI Desktop](imagens/painel-1-visao-executiva.png)
 
 ## O problema
 
@@ -49,7 +49,7 @@ São 4 páginas com a mesma identidade: verde para resultado, cor de barro para 
 
 ![Prévia da página Campanha e mix](imagens/painel-4-campanha-e-mix.png)
 
-As imagens do painel são prévias do layout, montadas com os números deste projeto. Não são capturas do Power BI Desktop, onde fontes e espaçamentos podem variar um pouco.
+A Visão executiva é uma captura do Power BI Desktop. As outras três páginas são prévias do layout, montadas com os números deste projeto, e podem variar um pouco em fontes e espaçamentos.
 
 ## Recomendações
 
@@ -80,7 +80,7 @@ excel/           curva ABC com fórmulas
 powerbi/         projeto do Power BI (.pbip), com modelo e relatório em texto
 scripts/         geração da base, limpeza, planilha, gráficos e conferência
 docs/            números de conferência entre SQL e Power BI
-imagens/         gráficos e prévias do painel usados neste README
+imagens/         gráficos, captura e prévias do painel usados neste README
 ```
 
 ## Como abrir o painel
